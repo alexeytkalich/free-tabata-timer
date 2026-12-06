@@ -21,6 +21,12 @@ vibrate.
 **Language.** The app follows the language of the iPhone. To change it for
 this app only: Settings → Apps → Tabata → Language.
 
+**Other players' cities.** The world map shows other players' cities with
+the names they gave them. Offensive names are not allowed. To complain about
+a name or a city, open its card on the map and tap Report, or write to
+alekseytkalich@gmail.com and name the plot: offending names and cities are
+hidden for everyone. To stop seeing a city yourself, tap Hide the city.
+
 Privacy policy: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
 
 ---
@@ -46,6 +52,14 @@ Bildschirm vibriert iOS möglicherweise nicht.
 
 **Sprache.** Die App folgt der Sprache des iPhones. Nur für diese App ändern:
 Einstellungen → Apps → Tabata → Sprache.
+
+**Städte anderer Spieler.** Die Weltkarte zeigt die Städte anderer Spieler
+mit den Namen, die sie ihnen gegeben haben. Beleidigende Namen sind nicht
+erlaubt. Um einen Namen oder eine Stadt zu melden, öffne ihre Karte auf der
+Weltkarte und tippe auf „Melden“, oder schreib an alekseytkalich@gmail.com
+und nenne das Grundstück: Anstößige Namen und Städte werden für alle
+ausgeblendet. Um eine Stadt selbst nicht mehr zu sehen, tippe auf „Stadt
+ausblenden“.
 
 Datenschutzerklärung: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
 
@@ -73,6 +87,13 @@ iOS peut ne pas vibrer.
 **Langue.** L’app suit la langue de l’iPhone. Pour la changer pour cette app
 seulement : Réglages → Apps → Tabata → Langue.
 
+**Villes des autres joueurs.** La carte du monde montre les villes des
+autres joueurs avec les noms qu’ils leur ont donnés. Les noms offensants
+sont interdits. Pour signaler un nom ou une ville, ouvrez sa fiche sur la
+carte et touchez « Signaler », ou écrivez à alekseytkalich@gmail.com en
+indiquant le terrain : les noms et les villes offensants sont masqués pour
+tous. Pour ne plus voir une ville vous-même, touchez « Masquer la ville ».
+
 Politique de confidentialité : https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
 
 ---
@@ -98,6 +119,13 @@ bloqueada, iOS puede no vibrar.
 
 **Idioma.** La app sigue el idioma del iPhone. Para cambiarlo solo para esta
 app: Ajustes → Apps → Tabata → Idioma.
+
+**Ciudades de otros jugadores.** El mapa del mundo muestra las ciudades de
+otros jugadores con los nombres que les dieron. Los nombres ofensivos no
+están permitidos. Para denunciar un nombre o una ciudad, abre su ficha en el
+mapa y toca «Denunciar», o escribe a alekseytkalich@gmail.com indicando la
+parcela: los nombres y las ciudades ofensivos se ocultan para todos. Para
+dejar de ver una ciudad tú mismo, toca «Ocultar la ciudad».
 
 Política de privacidad: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
 
@@ -125,6 +153,13 @@ non vibrare.
 **Lingua.** L’app segue la lingua dell’iPhone. Per cambiarla solo per questa
 app: Impostazioni → App → Tabata → Lingua.
 
+**Città degli altri giocatori.** La mappa del mondo mostra le città degli
+altri giocatori con i nomi che hanno dato loro. I nomi offensivi non sono
+ammessi. Per segnalare un nome o una città, apri la sua scheda sulla mappa e
+tocca «Segnala», oppure scrivi a alekseytkalich@gmail.com indicando il
+lotto: i nomi e le città offensivi vengono nascosti a tutti. Per non vedere
+più una città tu stesso, tocca «Nascondi la città».
+
 Informativa sulla privacy: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
 
 ---
@@ -150,5 +185,12 @@ Informativa sulla privacy: https://github.com/alexeytkalich/free-tabata-timer/bl
 
 **Язык.** Приложение следует языку iPhone. Сменить язык только для него:
 Настройки → Приложения → Табата → Язык.
+
+**Города других игроков.** На карте мира видны города других игроков с
+названиями, которые они им дали. Оскорбительные названия запрещены.
+Пожаловаться на название или город можно в его карточке на карте —
+«Пожаловаться» — или письмом на alekseytkalich@gmail.com с указанием участка:
+оскорбительные названия и города скрываются для всех. Чтобы самому больше не
+видеть город, нажмите «Скрыть город».
 
 Политика конфиденциальности: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRIVACY.md
