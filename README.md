@@ -1,4 +1,4 @@
-# Tabata: Interval Timer — Support
+# Self Architect — Support
 
 *Below: Deutsch · Français · Español · Italiano · Русский*
 
@@ -19,7 +19,7 @@ reliable while the timer is on screen; with the screen locked, iOS may not
 vibrate.
 
 **Language.** The app follows the language of the iPhone. To change it for
-this app only: Settings → Apps → Tabata → Language.
+this app only: Settings → Apps → Self Architect → Language.
 
 **Other players' cities.** The world map shows other players' cities with
 the names they gave them. Offensive names are not allowed. To complain about
@@ -31,7 +31,7 @@ Privacy policy: https://github.com/alexeytkalich/free-tabata-timer/blob/main/PRI
 
 ---
 
-# Tabata: Intervall-Timer — Support
+# Self Architect — Support
 
 Fragen, Probleme oder Ideen: schreib an alekseytkalich@gmail.com. Gib bitte
 dein iPhone-Modell und die iOS-Version an.
@@ -51,7 +51,7 @@ Sie ist zuverlässig, solange der Timer angezeigt wird; bei gesperrtem
 Bildschirm vibriert iOS möglicherweise nicht.
 
 **Sprache.** Die App folgt der Sprache des iPhones. Nur für diese App ändern:
-Einstellungen → Apps → Tabata → Sprache.
+Einstellungen → Apps → Self Architect → Sprache.
 
 **Städte anderer Spieler.** Die Weltkarte zeigt die Städte anderer Spieler
 mit den Namen, die sie ihnen gegeben haben. Beleidigende Namen sind nicht
@@ -65,7 +65,7 @@ Datenschutzerklärung: https://github.com/alexeytkalich/free-tabata-timer/blob/m
 
 ---
 
-# Tabata : minuteur HIIT — Assistance
+# Self Architect — Assistance
 
 Questions, problèmes ou idées : écrivez à alekseytkalich@gmail.com. Indiquez
 si possible le modèle de votre iPhone et la version d’iOS.
@@ -85,7 +85,7 @@ Signaux. Elle est fiable tant que le minuteur est à l’écran ; écran verroui
 iOS peut ne pas vibrer.
 
 **Langue.** L’app suit la langue de l’iPhone. Pour la changer pour cette app
-seulement : Réglages → Apps → Tabata → Langue.
+seulement : Réglages → Apps → Self Architect → Langue.
 
 **Villes des autres joueurs.** La carte du monde montre les villes des
 autres joueurs avec les noms qu’ils leur ont donnés. Les noms offensants
@@ -98,7 +98,7 @@ Politique de confidentialité : https://github.com/alexeytkalich/free-tabata-tim
 
 ---
 
-# Tabata: temporizador HIIT — Soporte
+# Self Architect — Soporte
 
 Preguntas, problemas o ideas: escribe a alekseytkalich@gmail.com. Indica, por
 favor, el modelo de tu iPhone y la versión de iOS.
@@ -118,7 +118,7 @@ Es fiable mientras el temporizador está en pantalla; con la pantalla
 bloqueada, iOS puede no vibrar.
 
 **Idioma.** La app sigue el idioma del iPhone. Para cambiarlo solo para esta
-app: Ajustes → Apps → Tabata → Idioma.
+app: Ajustes → Apps → Self Architect → Idioma.
 
 **Ciudades de otros jugadores.** El mapa del mundo muestra las ciudades de
 otros jugadores con los nombres que les dieron. Los nombres ofensivos no
@@ -131,7 +131,7 @@ Política de privacidad: https://github.com/alexeytkalich/free-tabata-timer/blob
 
 ---
 
-# Tabata: timer a intervalli — Assistenza
+# Self Architect — Assistenza
 
 Domande, problemi o idee: scrivi a alekseytkalich@gmail.com. Indica, per
 favore, il modello del tuo iPhone e la versione di iOS.
@@ -151,7 +151,7 @@ affidabile finché il timer è sullo schermo; a schermo bloccato iOS potrebbe
 non vibrare.
 
 **Lingua.** L’app segue la lingua dell’iPhone. Per cambiarla solo per questa
-app: Impostazioni → App → Tabata → Lingua.
+app: Impostazioni → App → Self Architect → Lingua.
 
 **Città degli altri giocatori.** La mappa del mondo mostra le città degli
 altri giocatori con i nomi che hanno dato loro. I nomi offensivi non sono
@@ -164,7 +164,7 @@ Informativa sulla privacy: https://github.com/alexeytkalich/free-tabata-timer/bl
 
 ---
 
-# Табата: интервальный таймер — поддержка
+# Self Architect — поддержка
 
 Вопросы, проблемы и пожелания: alekseytkalich@gmail.com. Укажите, пожалуйста,
 модель iPhone и версию iOS.
@@ -184,7 +184,7 @@ Informativa sulla privacy: https://github.com/alexeytkalich/free-tabata-timer/bl
 её не выдать.
 
 **Язык.** Приложение следует языку iPhone. Сменить язык только для него:
-Настройки → Приложения → Табата → Язык.
+Настройки → Приложения → Self Architect → Язык.
 
 **Города других игроков.** На карте мира видны города других игроков с
 названиями, которые они им дали. Оскорбительные названия запрещены.
