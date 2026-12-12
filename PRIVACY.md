@@ -2,7 +2,7 @@
 
 *Below: Deutsch · Français · Español · Italiano · Русский*
 
-*Last updated: 8 December 2026*
+*Last updated: 12 December 2026*
 
 The app has no account and no sign-in, no ads, no analytics and no
 third-party SDKs, and it does not track you.
@@ -15,7 +15,8 @@ cannot see it. The copy has no health answers, no pulse and no readings from
 Apple Health; it has your coins and the days your habits were done.
 
 **Apple Health.** If you allow it, the app reads your steps, sleep, flights
-climbed, exercise minutes and mindful minutes, and saves your workouts. This data stays on your
+climbed, exercise minutes, mindful minutes and the workouts other apps write
+(their type, time and app), and saves your workouts. This data stays on your
 device: it is not sent anywhere.
 
 **Your city on the internet** (with the City subscription). The app keeps its
@@ -44,7 +45,7 @@ Contact: alekseytkalich@gmail.com
 
 # Self Architect — Datenschutzerklärung
 
-*Stand: 8. Dezember 2026*
+*Stand: 12. Dezember 2026*
 
 Die App hat kein Konto und keine Anmeldung, keine Werbung, keine Analyse und
 keine SDKs von Drittanbietern, und sie verfolgt dich nicht.
@@ -59,8 +60,8 @@ und keine Daten aus Apple Health; sie enthält deine Münzen und die Tage, an
 denen du deine Gewohnheiten erfüllt hast.
 
 **Apple Health.** Wenn du es erlaubst, liest die App deine Schritte, deinen
-Schlaf, gestiegene Stockwerke, Trainingsminuten und Achtsamkeitsminuten und
-sichert deine Workouts.
+Schlaf, gestiegene Stockwerke, Trainingsminuten, Achtsamkeitsminuten und die
+Workouts anderer Apps (Art, Zeit und App) und sichert deine Workouts.
 Diese Daten bleiben auf deinem Gerät: Sie werden nirgendwohin gesendet.
 
 **Deine Stadt im Internet** (mit dem Abo für die Stadt). Die App bewahrt ihre
@@ -92,7 +93,7 @@ Kontakt: alekseytkalich@gmail.com
 
 # Self Architect — Politique de confidentialité
 
-*Mise à jour : 8 décembre 2026*
+*Mise à jour : 12 décembre 2026*
 
 L’app n’a ni compte ni connexion, ni publicité, ni statistiques d’usage, ni SDK
 tiers, et elle ne vous suit pas.
@@ -107,7 +108,8 @@ ni données d’Apple Santé ; elle contient vos pièces et les jours où vos
 habitudes ont été accomplies.
 
 **Apple Santé.** Si vous l’autorisez, l’app lit vos pas, votre sommeil, les
-étages montés, vos minutes d’exercice et vos minutes de pleine conscience, et
+étages montés, vos minutes d’exercice, vos minutes de pleine conscience et les
+entraînements enregistrés par d’autres apps (type, heure et app), et
 enregistre vos entraînements. Ces
 données restent sur votre appareil : elles ne sont envoyées nulle part.
 
@@ -140,7 +142,7 @@ Contact : alekseytkalich@gmail.com
 
 # Self Architect — Política de privacidad
 
-*Última actualización: 8 de diciembre de 2026*
+*Última actualización: 12 de diciembre de 2026*
 
 La app no tiene cuenta ni inicio de sesión, ni anuncios, ni analítica, ni SDK
 de terceros, y no te rastrea.
@@ -154,7 +156,8 @@ copia no contiene respuestas de salud, ni pulso, ni datos de Apple Salud;
 contiene tus monedas y los días en que cumpliste tus hábitos.
 
 **Apple Salud.** Si lo permites, la app lee tus pasos, tu sueño, los pisos
-subidos, tus minutos de ejercicio y tus minutos de atención plena, y guarda tus
+subidos, tus minutos de ejercicio, tus minutos de atención plena y los
+entrenamientos que guardan otras apps (tipo, hora y app), y guarda tus
 entrenamientos. Estos datos se
 quedan en tu dispositivo: no se envían a ningún sitio.
 
@@ -187,7 +190,7 @@ Contacto: alekseytkalich@gmail.com
 
 # Self Architect — Informativa sulla privacy
 
-*Ultimo aggiornamento: 8 dicembre 2026*
+*Ultimo aggiornamento: 12 dicembre 2026*
 
 L’app non ha account né accesso, né pubblicità, né analisi, né SDK di terze
 parti, e non ti traccia.
@@ -202,8 +205,8 @@ né dati di Apple Salute; contiene le tue monete e i giorni in cui hai
 completato le tue abitudini.
 
 **Apple Salute.** Se lo consenti, l’app legge i tuoi passi, il sonno, i piani
-saliti, i minuti di allenamento e i minuti di consapevolezza, e salva i tuoi
-allenamenti. Questi dati
+saliti, i minuti di allenamento, i minuti di consapevolezza e gli allenamenti
+registrati da altre app (tipo, ora e app), e salva i tuoi allenamenti. Questi dati
 restano sul tuo dispositivo: non vengono inviati da nessuna parte.
 
 **La tua città su internet** (con l’abbonamento alla città). L’app conserva il
@@ -236,7 +239,7 @@ Contatto: alekseytkalich@gmail.com
 
 # Self Architect — политика конфиденциальности
 
-*Обновлено: 8 декабря 2026 г.*
+*Обновлено: 12 декабря 2026 г.*
 
 В приложении нет аккаунта и входа, рекламы, аналитики и сторонних SDK, оно
 не отслеживает вас.
@@ -249,7 +252,8 @@ Contatto: alekseytkalich@gmail.com
 из Apple Health; в ней ваши монеты и дни выполненных привычек.
 
 **Apple Health.** Если вы разрешите, приложение читает шаги, сон, этажи,
-минуты тренировок и минуты осознанности и сохраняет ваши тренировки. Эти данные остаются на
+минуты тренировок, минуты осознанности и тренировки других приложений (вид,
+время и приложение) и сохраняет ваши тренировки. Эти данные остаются на
 устройстве и никуда не отправляются.
 
 **Ваш город в интернете** (с подпиской на город). Мир игры хранится в iCloud
