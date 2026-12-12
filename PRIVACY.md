@@ -15,7 +15,7 @@ cannot see it. The copy has no health answers, no pulse and no readings from
 Apple Health; it has your coins and the days your habits were done.
 
 **Apple Health.** If you allow it, the app reads your steps, sleep, flights
-climbed and exercise minutes, and saves your workouts. This data stays on your
+climbed, exercise minutes and mindful minutes, and saves your workouts. This data stays on your
 device: it is not sent anywhere.
 
 **Your city on the internet** (with the City subscription). The app keeps its
@@ -59,7 +59,8 @@ und keine Daten aus Apple Health; sie enthält deine Münzen und die Tage, an
 denen du deine Gewohnheiten erfüllt hast.
 
 **Apple Health.** Wenn du es erlaubst, liest die App deine Schritte, deinen
-Schlaf, gestiegene Stockwerke und Trainingsminuten und sichert deine Workouts.
+Schlaf, gestiegene Stockwerke, Trainingsminuten und Achtsamkeitsminuten und
+sichert deine Workouts.
 Diese Daten bleiben auf deinem Gerät: Sie werden nirgendwohin gesendet.
 
 **Deine Stadt im Internet** (mit dem Abo für die Stadt). Die App bewahrt ihre
@@ -106,7 +107,8 @@ ni données d’Apple Santé ; elle contient vos pièces et les jours où vos
 habitudes ont été accomplies.
 
 **Apple Santé.** Si vous l’autorisez, l’app lit vos pas, votre sommeil, les
-étages montés et vos minutes d’exercice, et enregistre vos entraînements. Ces
+étages montés, vos minutes d’exercice et vos minutes de pleine conscience, et
+enregistre vos entraînements. Ces
 données restent sur votre appareil : elles ne sont envoyées nulle part.
 
 **Votre ville sur Internet** (avec l’abonnement à la ville). L’app conserve
@@ -152,7 +154,8 @@ copia no contiene respuestas de salud, ni pulso, ni datos de Apple Salud;
 contiene tus monedas y los días en que cumpliste tus hábitos.
 
 **Apple Salud.** Si lo permites, la app lee tus pasos, tu sueño, los pisos
-subidos y tus minutos de ejercicio, y guarda tus entrenamientos. Estos datos se
+subidos, tus minutos de ejercicio y tus minutos de atención plena, y guarda tus
+entrenamientos. Estos datos se
 quedan en tu dispositivo: no se envían a ningún sitio.
 
 **Tu ciudad en internet** (con la suscripción a la ciudad). La app guarda su
@@ -199,7 +202,8 @@ né dati di Apple Salute; contiene le tue monete e i giorni in cui hai
 completato le tue abitudini.
 
 **Apple Salute.** Se lo consenti, l’app legge i tuoi passi, il sonno, i piani
-saliti e i minuti di allenamento, e salva i tuoi allenamenti. Questi dati
+saliti, i minuti di allenamento e i minuti di consapevolezza, e salva i tuoi
+allenamenti. Questi dati
 restano sul tuo dispositivo: non vengono inviati da nessuna parte.
 
 **La tua città su internet** (con l’abbonamento alla città). L’app conserva il
@@ -244,8 +248,8 @@ Contatto: alekseytkalich@gmail.com
 телефона; мы её не видим. В копии нет ответов о здоровье, пульса и данных
 из Apple Health; в ней ваши монеты и дни выполненных привычек.
 
-**Apple Health.** Если вы разрешите, приложение читает шаги, сон, этажи и
-минуты тренировок и сохраняет ваши тренировки. Эти данные остаются на
+**Apple Health.** Если вы разрешите, приложение читает шаги, сон, этажи,
+минуты тренировок и минуты осознанности и сохраняет ваши тренировки. Эти данные остаются на
 устройстве и никуда не отправляются.
 
 **Ваш город в интернете** (с подпиской на город). Мир игры хранится в iCloud
